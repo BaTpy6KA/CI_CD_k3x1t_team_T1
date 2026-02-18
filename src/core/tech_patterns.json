@@ -1,0 +1,34 @@
+{
+    "languages": {
+        "python": ["*.py", "requirements.txt", "pyproject.toml", "setup.py", "Pipfile", "pyproject.toml"],
+        "javascript": ["*.js", "*.ts", "package.json", "*.jsx", "*.tsx", "yarn.lock", "package-lock.json"],
+        "java": ["*.java", "pom.xml", "build.gradle", "build.gradle.kts", "*.jar", "*.war"],
+        "go": ["*.go", "go.mod", "go.sum", "Gopkg.toml", "glide.yaml"],
+        "rust": ["*.rs", "Cargo.toml", "Cargo.lock"],
+        "php": ["*.php", "composer.json", "composer.lock", "*.php5", "*.php7"],
+        "kotlin": ["*.kt", "*.kts", "build.gradle.kts", "settings.gradle.kts"],
+        "typescript": ["*.ts", "*.tsx", "tsconfig.json", "package.json", "tslint.json", "eslint.config.js"]
+    },
+    "frameworks": {
+        "django": ["manage.py", "wsgi.py", "asgi.py", "settings.py", "urls.py"],
+        "flask": ["flask_app.py", "app.py", "application.py", "wsgi.py"],
+        "react": ["package.json", "src/App.js", "src/App.tsx", "src/index.js", "src/index.tsx", "public/index.html"],
+        "vue": ["vue.config.js", "src/main.js", "src/main.ts", "package.json", "vite.config.js"],
+        "spring": ["pom.xml", "src/main/java/**/Application.java", "application.properties", "application.yml", "build.gradle"],
+        "express": ["package.json", "app.js", "server.js", "index.js", "bin/www"],
+        "spring-boot": ["pom.xml", "src/main/java/**/Application.java", "application.properties", "application.yml", "build.gradle"],
+        "fastapi": ["main.py", "requirements.txt", "pyproject.toml", "alembic.ini"],
+        "gin": ["main.go", "go.mod", "routes.go", "*.go"],
+        "echo": ["main.go", "go.mod", "*.go"]
+    },
+    "tools": {
+        "docker": ["Dockerfile", "docker-compose.yml", "docker-compose.yaml", ".dockerignore"],
+        "kubernetes": ["*.yaml", "*.yml", "k8s/", "kubernetes/", "manifests/", "helm/"],
+        "terraform": ["*.tf", ".terraform/", "terraform.tfvars", ".terraform.lock.hcl"],
+        "ansible": ["ansible.cfg", "playbook.yml", "inventory", "hosts", "roles/"],
+        "gradle": ["build.gradle", "build.gradle.kts", "settings.gradle", "settings.gradle.kts", "gradlew", "gradle/"],
+        "maven": ["pom.xml", "mvnw", ".mvn/", "target/"],
+        "npm": ["package.json", "package-lock.json", "node_modules/", ".npmrc"],
+        "yarn": ["package.json", "yarn.lock", "node_modules/", ".yarnrc"]
+    }
+}

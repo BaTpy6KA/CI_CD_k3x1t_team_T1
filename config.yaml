@@ -1,0 +1,27 @@
+general:
+  temp_dir: "/tmp/autopipe"
+  timeout: 30
+  max_file_size: 10485760
+
+ci_systems:
+  supported:
+    - jenkins
+    - gitlab
+    - github
+  default: gitlab
+
+detection:
+  languages:
+    - python
+    - javascript
+    - java
+    - go
+    - typescript
+    - kotlin
+  frameworks:
+    - django
+    - flask
+    - react
+    - vue
+    - spring
+    - express
